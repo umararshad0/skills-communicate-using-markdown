@@ -1,5 +1,7 @@
 # Daily Learning
 
+This page captures my daily learning goals and a useful command to remember.
+
 ## Morning Planning
 
 <img alt="Cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
