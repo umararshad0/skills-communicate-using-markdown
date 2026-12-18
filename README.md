@@ -24,6 +24,10 @@ The exercise demonstrates several GitHub Markdown features in [day-1.md](day-1.m
 
 The completed learning page is available in [`day-1.md`](day-1.md).
 
+## Status
+
+Completed.
+
 [![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/umararshad0/skills-communicate-using-markdown/issues/1)
 
 ---
